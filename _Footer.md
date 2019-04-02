@@ -1,0 +1,1 @@
+All Rights belong to Superkids e-tutoring
